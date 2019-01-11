@@ -1,4 +1,4 @@
-below code makes inserted output_value `nullptr`
+below code makes inserted output_value as `nullptr`
 ```bash
 ---------------------------------------------------------------
 c_api.cc:2569
