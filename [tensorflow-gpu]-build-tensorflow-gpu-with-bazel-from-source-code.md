@@ -111,3 +111,10 @@ Configuration finished
 ```bash
 $ bazel build --config=opt --config=cuda --cxxopt="-D_GLIBCXX_USE_CXX11_ABI=0" //tensorflow/tools/pip_package:build_pip_package --verbose_failures --action_env="LD_LIBRARY_PATH=${LD_LIBRARY_PATH}"
 ```
+
+* `.bashrc`
+```bash
+# for cuda
+export PATH=/usr/local/cuda-9.0/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/usr/local/cuda-9.0/lib6
+```
