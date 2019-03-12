@@ -11,6 +11,10 @@
 2019-03-12 20:10:40.178233: E tensorflow/stream_executor/cuda/cuda_dnn.cc:340] possibly insufficient driver version: 390.116.0
 ```
 To solve above errors, I upgraded nvidia driver version to 418 from 390.([guide](http://ubuntuhandbook.org/index.php/2019/03/install-nvidia-418-43-g-sync-support-ubuntu-18-04/))
+No input method(KB, mouse) is working after 418
+```bash
+$ sudo apt-get install xserver-xorg-input-all
+```
 
 ### build tensorflow shared library for C++
 ```bash
